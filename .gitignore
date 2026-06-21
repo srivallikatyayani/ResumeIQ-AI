@@ -1,0 +1,39 @@
+# Python
+
+.venv/
+**pycache**/
+*.pyc
+
+# Database
+
+*.db
+
+# Environment Variables
+
+.env
+
+# Node
+
+node_modules/
+.next/
+
+# Logs
+
+*.log
+
+# VS Code
+
+.vscode/
+
+# OS files
+
+Thumbs.db
+.DS_Store
+
+
+storage/
+.venv/
+node_modules/
+.env
+*.db
+.next/
